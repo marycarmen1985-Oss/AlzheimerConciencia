@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alzheimer Conciencia | Comunidad y Recursos</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              dark: '#4C1D95',
+              primary: '#6D28D9',
+              soft: '#8B5CF6',
+              lilac: '#EDE9FE',
+              tint: '#F5F3FF',
+              ink: '#1F2937',
+              muted: '#4B5563',
+              border: '#D1D5DB'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            serif: ['Lora', 'Georgia', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      color: #1F2937;
+      background-color: #FFFFFF;
+    }
+    @keyframes fadeScale {
+      from { opacity: 0; transform: scale(0.96); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    .modal-animate {
+      animation: fadeScale 0.2s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- HEADER LIMPIO Y MODERNO -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-gray-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#inicio" class="flex items-center gap-2.5">
+        <span class="w-8 h-8 rounded-full bg-brand-primary text-white flex items-center justify-center font-serif font-bold text-sm">
+          AC
+        </span>
+        <span class="text-lg font-bold text-brand-dark tracking-tight">
+          Alzheimer Conciencia
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-700">
+        <a href="#inicio" class="hover:text-brand-primary transition">Inicio</a>
+        <a href="#sobre-mi" class="hover:text-brand-primary transition">Sobre Mí</a>
+        <a href="#proposito" class="hover:text-brand-primary transition">Propósito</a>
+        <a href="#tienda" class="hover:text-brand-primary transition">Tienda</a>
+        <a href="#educate" class="hover:text-brand-primary transition">Edúcate</a>
+        <a
+          href="#contacto"
+          class="px-4 py-1.5 rounded-full bg-brand-primary text-white hover:bg-brand-dark transition"
+        >
+          Contacto
+        </a>
+      </nav>
+
+      <button
+        id="menuBtn"
+        class="md:hidden p-2 rounded-md border border-gray-300 text-gray-700"
+        aria-label="Abrir menú"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Menú Móvil -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-gray-200 px-4 py-3 space-y-2 text-sm font-medium text-gray-700">
+      <a href="#inicio" class="block py-1 hover:text-brand-primary">Inicio</a>
+      <a href="#sobre-mi" class="block py-1 hover:text-brand-primary">Sobre Mí</a>
+      <a href="#proposito" class="block py-1 hover:text-brand-primary">Propósito</a>
+      <a href="#tienda" class="block py-1 hover:text-brand-primary">Tienda</a>
+      <a href="#educate" class="block py-1 hover:text-brand-primary">Edúcate</a>
+      <a href="#contacto" class="block py-1.5 text-center rounded-full bg-brand-primary text-white">Contacto</a>
+    </div>
+  </header>
+
+  <!-- INICIO -->
+  <section id="inicio" class="bg-brand-tint border-b border-gray-200 py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-12 gap-10 items-center">
+      <div class="md:col-span-7 space-y-5">
+        <span class="inline-block px-3 py-1 rounded-full bg-brand-lilac text-brand-dark text-xs font-semibold uppercase tracking-wider">
+          Concientización y Apoyo
+        </span>
+        <h1 class="font-serif text-4xl sm:text-5xl font-bold text-gray-900 leading-tight">
+          Acompañar con amor, comprender el Alzheimer y cuidar a quien cuida.
+        </h1>
+        <p class="text-base sm:text-lg text-gray-600 leading-relaxed max-w-xl">
+          Un espacio de información clara, empatía y recursos imprimibles diseñados para hacer más llevadero el camino del cuidador.
+        </p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a
+            href="#tienda"
+            class="px-6 py-2.5 rounded-full bg-brand-primary text-white font-semibold hover:bg-brand-dark transition"
+          >
+            Ver Tienda
+          </a>
+          <a
+            href="#proposito"
+            class="px-6 py-2.5 rounded-full bg-white text-gray-800 border border-gray-300 font-semibold hover:border-brand-primary hover:text-brand-primary transition"
+          >
+            Nuestro Propósito
+          </a>
+        </div>
+      </div>
+
+      <!-- Ilustración simbólica referente al Alzheimer (lazo morado + mente/recuerdos) -->
+      <div class="md:col-span-5 flex justify-center">
+        <div class="w-full max-w-sm bg-white border border-gray-300 rounded-2xl p-8 shadow-sm text-center">
+          <svg class="w-28 h-28 mx-auto text-brand-primary" viewBox="0 0 120 120" fill="none">
+            <circle cx="60" cy="60" r="54" fill="#EDE9FE" />
+            <path
+              d="M60 95C60 95 28 74 28 49C28 38 37 29 48 29C54 29 58 33 60 36C62 33 66 29 72 29C83 29 92 38 92 49C92 74 60 95 60 95Z"
+              stroke="#6D28D9"
+              stroke-width="4"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M46 52C46 47 50 43 55 43M74 52C74 47 70 43 65 43M52 63C55 66 65 66 68 63"
+              stroke="#8B5CF6"
+              stroke-width="3.5"
+              stroke-linecap="round"
+            />
+          </svg>
+          <p class="mt-4 font-serif text-lg font-semibold text-gray-900">
+            Visibilidad &amp; Memoria
+          </p>
+          <p class="text-sm text-gray-500 mt-1">
+            Porque detrás de cada diagnóstico hay una historia y un cuidador que merece apoyo.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section id="sobre-mi" class="py-16 md:py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center space-y-5">
+      <span class="text-xs font-bold uppercase tracking-widest text-brand-primary">Sobre Mí</span>
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-gray-900">
+        Una comunidad creada desde la experiencia real
+      </h2>
+      <p class="text-gray-600 leading-relaxed text-base sm:text-lg">
+        Soy Mary Carmen, creadora de <strong>Alzheimer Conciencia</strong>. Este espacio nació acompañando a mi mamá en el día a día: entendiendo las dudas, el cansancio silencioso y también la importancia de celebrar los pequeños momentos. Aquí comparto lo que aprendo para que ningún cuidador se sienta solo.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROPÓSITO -->
+  <section id="proposito" class="py-16 md:py-20 bg-brand-tint border-y border-gray-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-primary">Propósito</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-gray-900 mt-2">
+          Hacer visible al cuidador de pacientes con Alzheimer
+        </h2>
+        <p class="text-gray-600 mt-3">
+          Cuidar requiere paciencia, amor y desgaste emocional. Nuestro propósito es dar voz, validación y herramientas prácticas a quienes sostienen el cuidado.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white border border-gray-300 rounded-xl p-6">
+          <h3 class="font-bold text-lg text-brand-dark mb-2">Visibilidad</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">
+            Reconocer el papel fundamental del cuidador principal, sus emociones y su necesidad de descanso y apoyo.
+          </p>
+        </div>
+
+        <div class="bg-white border border-gray-300 rounded-xl p-6">
+          <h3 class="font-bold text-lg text-brand-dark mb-2">Acompañamiento</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">
+            Construir una red honesta donde compartir experiencias reales, sin juicios y con un lenguaje cercano.
+          </p>
+        </div>
+
+        <div class="bg-white border border-gray-300 rounded-xl p-6">
+          <h3 class="font-bold text-lg text-brand-dark mb-2">Herramientas Prácticas</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">
+            Ofrecer recursos imprimibles y guías sencillas que faciliten la rutina diaria en casa.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIENDA -->
+  <section id="tienda" class="py-16 md:py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-primary">Tienda</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-gray-900 mt-2">
+          Infoproductos para Imprimir
+        </h2>
+        <p class="text-gray-600 mt-3">
+          Descarga recursos en PDF listos para usar. Paga con <strong>PayPal</strong> o en criptomonedas (<strong>USDC / USDT</strong>).
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Producto 1 -->
+        <article class="flex flex-col justify-between bg-white border border-gray-300 rounded-xl p-6 shadow-sm">
+          <div>
+            <span class="inline-block text-xs font-semibold text-brand-dark bg-brand-lilac px-2.5 py-1 rounded">PDF Imprimible</span>
+            <h3 class="font-bold text-xl text-gray-900 mt-3">Planificador de Estimulación Cognitiva</h3>
+            <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+              Ejercicios sencillos para acompañar la memoria y la rutina diaria desde casa.
+            </p>
+            <p class="text-2xl font-bold text-brand-dark mt-4">$7.00 <span class="text-xs font-normal text-gray-500">USD</span></p>
+          </div>
+          <div class="mt-5 space-y-2">
+            <a
+              href="https://www.paypal.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="block w-full text-center py-2.5 rounded-lg bg-brand-primary text-white text-sm font-semibold hover:bg-brand-dark transition"
+            >
+              Pagar con PayPal
+            </a>
+            <button
+              onclick="openCrypto('Planificador de Estimulación Cognitiva', '$7.00 USD')"
+              class="block w-full text-center py-2.5 rounded-lg bg-brand-lilac text-brand-dark border border-brand-soft text-sm font-semibold hover:bg-purple-200 transition"
+            >
+              Pagar con USDC / USDT
+            </button>
+          </div>
+        </article>
+
+        <!-- Producto 2 -->
+        <article class="flex flex-col justify-between bg-white border border-gray-300 rounded-xl p-6 shadow-sm">
+          <div>
+            <span class="inline-block text-xs font-semibold text-brand-dark bg-brand-lilac px-2.5 py-1 rounded">Kit PDF</span>
+            <h3 class="font-bold text-xl text-gray-900 mt-3">Tarjetas de Identificación y Emergencia</h3>
+            <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+              Plantillas claras para llevar datos médicos, alergias y contactos importantes siempre a mano.
+            </p>
+            <p class="text-2xl font-bold text-brand-dark mt-4">$5.00 <span class="text-xs font-normal text-gray-500">USD</span></p>
+          </div>
+          <div class="mt-5 space-y-2">
+            <a
+              href="https://www.paypal.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="block w-full text-center py-2.5 rounded-lg bg-brand-primary text-white text-sm font-semibold hover:bg-brand-dark transition"
+            >
+              Pagar con PayPal
+            </a>
+            <button
+              onclick="openCrypto('Tarjetas de Identificación y Emergencia', '$5.00 USD')"
+              class="block w-full text-center py-2.5 rounded-lg bg-brand-lilac text-brand-dark border border-brand-soft text-sm font-semibold hover:bg-purple-200 transition"
+            >
+              Pagar con USDC / USDT
+            </button>
+          </div>
+        </article>
+
+        <!-- Producto 3 -->
+        <article class="flex flex-col justify-between bg-white border border-gray-300 rounded-xl p-6 shadow-sm">
+          <div>
+            <span class="inline-block text-xs font-semibold text-brand-dark bg-brand-lilac px-2.5 py-1 rounded">Flashcards PDF</span>
+            <h3 class="font-bold text-xl text-gray-900 mt-3">Vocabulario Visual del Hogar</h3>
+            <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+              Tarjetas imprimibles de fácil lectura para apoyar la comunicación cotidiana con objetos de la casa.
+            </p>
+            <p class="text-2xl font-bold text-brand-dark mt-4">$6.00 <span class="text-xs font-normal text-gray-500">USD</span></p>
+          </div>
+          <div class="mt-5 space-y-2">
+            <a
+              href="https://www.paypal.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="block w-full text-center py-2.5 rounded-lg bg-brand-primary text-white text-sm font-semibold hover:bg-brand-dark transition"
+            >
+              Pagar con PayPal
+            </a>
+            <button
+              onclick="openCrypto('Vocabulario Visual del Hogar', '$6.00 USD')"
+              class="block w-full text-center py-2.5 rounded-lg bg-brand-lilac text-brand-dark border border-brand-soft text-sm font-semibold hover:bg-purple-200 transition"
+            >
+              Pagar con USDC / USDT
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDÚCATE -->
+  <section id="educate" class="py-16 md:py-20 bg-brand-tint border-y border-gray-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-primary">Edúcate</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-gray-900 mt-2">
+            Artículos del Blog
+          </h2>
+        </div>
+        <a
+          href="https://alzheimerconciencia.blogspot.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-sm font-semibold text-brand-primary hover:underline"
+        >
+          Ver todos los artículos →
+        </a>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <article class="bg-white border border-gray-300 rounded-xl p-6 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-semibold text-brand-primary">Rutinas</span>
+            <h3 class="font-bold text-lg text-gray-900 mt-2">Sombras, espejos y la hora del baño</h3>
+            <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+              Pequeños ajustes en el entorno para brindar tranquilidad durante los cuidados diarios.
+            </p>
+          </div>
+          <a
+            href="https://alzheimerconciencia.blogspot.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-4 text-sm font-semibold text-brand-primary hover:underline"
+          >
+            Leer artículo →
+          </a>
+        </article>
+
+        <article class="bg-white border border-gray-300 rounded-xl p-6 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-semibold text-brand-primary">Autonomía</span>
+            <h3 class="font-bold text-lg text-gray-900 mt-2">Pequeñas tareas supervisadas en casa</h3>
+            <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+              Actividades sencillas que fortalecen la autoestima y el movimiento en la rutina del hogar.
+            </p>
+          </div>
+          <a
+            href="https://alzheimerconciencia.blogspot.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-4 text-sm font-semibold text-brand-primary hover:underline"
+          >
+            Leer artículo →
+          </a>
+        </article>
+
+        <article class="bg-white border border-gray-300 rounded-xl p-6 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-semibold text-brand-primary">Cuidadores</span>
+            <h3 class="font-bold text-lg text-gray-900 mt-2">No estás roto por sentir cansancio</h3>
+            <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+              Un recordatorio honesto sobre la importancia de validar el agotamiento del cuidador.
+            </p>
+          </div>
+          <a
+            href="https://alzheimerconciencia.blogspot.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-4 text-sm font-semibold text-brand-primary hover:underline"
+          >
+            Leer artículo →
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="py-16 md:py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+      <span class="text-xs font-bold uppercase tracking-widest text-brand-primary">Contacto</span>
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-gray-900 mt-2">
+        Conecta con nosotros
+      </h2>
+      <p class="text-gray-600 mt-3 max-w-xl mx-auto">
+        Síguenos en nuestras redes, lee el blog o escríbenos directamente.
+      </p>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-10">
+        <a
+          href="mailto:alzheimerconciencia@gmail.com"
+          class="border border-gray-300 rounded-xl p-4 hover:border-brand-primary hover:bg-brand-tint transition"
+        >
+          <p class="font-bold text-gray-900 text-sm">Correo</p>
+          <p class="text-xs text-gray-600 mt-1 break-all">alzheimerconciencia@gmail.com</p>
+        </a>
+
+        <a
+          href="https://alzheimerconciencia.blogspot.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="border border-gray-300 rounded-xl p-4 hover:border-brand-primary hover:bg-brand-tint transition"
+        >
+          <p class="font-bold text-gray-900 text-sm">Blog</p>
+          <p class="text-xs text-gray-600 mt-1">alzheimerconciencia.blogspot.com</p>
+        </a>
+
+        <a
+          href="https://www.youtube.com/@alzheimerconciencia"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="border border-gray-300 rounded-xl p-4 hover:border-brand-primary hover:bg-brand-tint transition"
+        >
+          <p class="font-bold text-gray-900 text-sm">YouTube</p>
+          <p class="text-xs text-gray-600 mt-1">@alzheimerconciencia</p>
+        </a>
+
+        <a
+          href="https://www.youtube.com/@alzheimerconciencia"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="border border-gray-300 rounded-xl p-4 hover:border-brand-primary hover:bg-brand-tint transition"
+        >
+          <p class="font-bold text-gray-900 text-sm">Podcast</p>
+          <p class="text-xs text-gray-600 mt-1">El Paciente Invisible</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-gray-300 bg-brand-tint py-6 text-center text-sm text-gray-600">
+    © 2026 Alzheimer Conciencia — Todos los derechos reservados.
+  </footer>
+
+  <!-- MODAL PAGO USDC / USDT -->
+  <div id="cryptoModal" class="hidden fixed inset-0 z-50 bg-gray-900/60 flex items-center justify-center p-4">
+    <div class="bg-white border border-gray-300 rounded-2xl max-w-md w-full p-6 shadow-xl modal-animate">
+      <div class="flex items-start justify-between">
+        <div>
+          <span class="text-xs font-bold uppercase text-brand-primary">Pago Crypto</span>
+          <h3 id="modalTitle" class="font-bold text-lg text-gray-900 mt-0.5">Producto</h3>
+          <p id="modalPrice" class="text-sm text-gray-600">$0.00 USD</p>
+        </div>
+        <button onclick="closeCrypto()" class="text-gray-500 hover:text-gray-900 text-lg font-bold">✕</button>
+      </div>
+
+      <div class="mt-4 space-y-3">
+        <div>
+          <label class="block text-xs font-semibold text-gray-700 mb-1">Red / Moneda</label>
+          <select id="cryptoNet" onchange="updateAddr()" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm">
+            <option value="usdt-trc20">USDT (TRC20)</option>
+            <option value="usdc-bep20">USDC (BEP20)</option>
+            <option value="usdc-polygon">USDC (Polygon)</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-gray-700 mb-1">Dirección</label>
+          <div class="flex gap-2">
+            <input id="walletInput" type="text" readonly class="w-full border border-gray-300 bg-gray-50 rounded-lg px-3 py-2 text-xs font-mono" />
+            <button onclick="copyAddr()" class="px-3 py-2 bg-brand-primary text-white text-xs font-semibold rounded-lg hover:bg-brand-dark">
+              Copiar
+            </button>
+          </div>
+          <p id="copiedMsg" class="hidden text-xs text-green-600 font-medium mt-1">¡Copiado!</p>
+        </div>
+
+        <p class="text-xs text-gray-600 bg-brand-tint border border-gray-200 rounded-lg p-3">
+          Envía el comprobante a <strong>alzheimerconciencia@gmail.com</strong> con el nombre del infoproducto para recibir tu archivo.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    const addrs = {
+      'usdt-trc20': 'TU_WALLET_USDT_TRC20',
+      'usdc-bep20': 'TU_WALLET_USDC_BEP20',
+      'usdc-polygon': 'TU_WALLET_USDC_POLYGON'
+    };
+
+    function openCrypto(name, price) {
+      document.getElementById('modalTitle').textContent = name;
+      document.getElementById('modalPrice').textContent = price;
+      document.getElementById('copiedMsg').classList.add('hidden');
+      updateAddr();
+      document.getElementById('cryptoModal').classList.remove('hidden');
+    }
+
+    function closeCrypto() {
+      document.getElementById('cryptoModal').classList.add('hidden');
+    }
+
+    function updateAddr() {
+      const net = document.getElementById('cryptoNet').value;
+      document.getElementById('walletInput').value = addrs[net];
+    }
+
+    function copyAddr() {
+      const el = document.getElementById('walletInput');
+      el.select();
+      navigator.clipboard.writeText(el.value);
+      document.getElementById('copiedMsg').classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
